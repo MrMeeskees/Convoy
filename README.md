@@ -1,6 +1,6 @@
 # Hell Captains
 
-**Hell Captains** is a **GameMaker Studio–based 2D game project** set in an alternate World War II dieselpunk universe featuring flying warships, interior ship combat, and crew-driven systems.
+**Convoy** is a **GameMaker Studio–based 2D game project** set in a galaxy far far away featuring flying fleet tactics, ship combat, and crew-driven systems.
 
 ---
 
