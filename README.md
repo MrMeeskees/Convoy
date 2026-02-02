@@ -1,4 +1,4 @@
-# Hell Captains
+# Convoy
 
 **Convoy** is a **GameMaker Studio–based 2D game project** set in a galaxy far far away featuring flying fleet tactics, ship combat, and crew-driven systems.
 
